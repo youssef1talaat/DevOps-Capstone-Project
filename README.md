@@ -562,6 +562,25 @@ Keep the bootstrap state file until the bootstrap destroy has completed
 successfully. Verify that the EKS cluster, node group, NAT Gateway, load
 balancer, and other billable resources have been removed.
 
+
+## Project evidence
+
+Screenshots captured during the successful deployment, verification,
+and infrastructure teardown:
+
+| Screenshot | Description |
+|---|---|
+| [01 – Kubernetes resources](evidence/01-kubernetes-resources.png) | Kubernetes application resources |
+| [02 – EKS worker nodes](evidence/02-eks-worker-nodes.png) | Healthy EKS worker nodes |
+| [03 – Terraform apply](evidence/03-terraform-successful-apply.png) | Successful infrastructure provisioning |
+| [04 – Application CI/CD](evidence/04-app-cicd-success.png) | Successful CI/CD pipeline |
+| [05 – Application running](evidence/05-application-running.png) | Production application response |
+| [06 – Application readiness](evidence/06-application-readiness.png) | Application readiness verification |
+| [07 – Final production verification](evidence/07-final-production-verification.png) | Final deployed application verification |
+| [08 – Terraform destroy](evidence/08-terraform-destroy-success.png) | Successful infrastructure destruction workflow |
+| [09 – AWS VPC deletion](evidence/09-aws-vpc-deleted-confirmation.png) | AWS confirmation that the project VPC was deleted |
+
+
 ## Project evidence and submission checklist
 
 Capture evidence from the actual runs and environment before teardown:
